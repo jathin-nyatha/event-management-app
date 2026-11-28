@@ -1,0 +1,5 @@
+/.idea/
+.env
+.env.*
+!.env.example
+/event-management/src/main/resources/application.properties
